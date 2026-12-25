@@ -1,0 +1,377 @@
+{
+ "ctown": {
+  "ap": {
+   "local|all": [
+    0.42184657153110255,
+    0.41843749682697773,
+    0.4264893796499262
+   ],
+   "graph|all": [
+    0.7157124489139524,
+    0.7054727369323062,
+    0.7226100059295117
+   ],
+   "graph_dyn|all": [
+    0.9578024362214832,
+    0.9556143717404277,
+    0.9591842436260744
+   ],
+   "local|without_flagged": [
+    0.3936362915982709,
+    0.3881640975550072,
+    0.3987724859397146
+   ],
+   "graph|without_flagged": [
+    0.6967420522603152,
+    0.6857348785571783,
+    0.7016958032494692
+   ],
+   "graph_dyn|without_flagged": [
+    0.9553574253754062,
+    0.9533182325459332,
+    0.9575405754710096
+   ]
+  },
+  "gains": {
+   "over_local|all|scenario": {
+    "mean": 0.5357028999999999,
+    "min": 0.531207,
+    "max": 0.539713,
+    "lowest_lo": 0.418848,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|scenario": {
+    "mean": 0.24286270000000001,
+    "min": 0.237216,
+    "max": 0.253949,
+    "lowest_lo": 0.161176,
+    "seeds_above_zero": 10
+   },
+   "over_rule|all|scenario": {
+    "mean": 0.11532830000000001,
+    "min": 0.113118,
+    "max": 0.116868,
+    "lowest_lo": 0.057099,
+    "seeds_above_zero": 10
+   },
+   "over_local|all|plc_group": {
+    "mean": 0.5181925000000001,
+    "min": 0.512636,
+    "max": 0.522156,
+    "lowest_lo": 0.213182,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|plc_group": {
+    "mean": 0.24623279999999997,
+    "min": 0.240942,
+    "max": 0.256495,
+    "lowest_lo": 0.102027,
+    "seeds_above_zero": 10
+   },
+   "over_rule|all|plc_group": {
+    "mean": 0.11191119999999999,
+    "min": 0.109586,
+    "max": 0.113939,
+    "lowest_lo": 0.02329,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|scenario": {
+    "mean": 0.5623805,
+    "min": 0.557906,
+    "max": 0.568618,
+    "lowest_lo": 0.441792,
+    "seeds_above_zero": 10
+   },
+   "over_graph|without_flagged|scenario": {
+    "mean": 0.26004879999999997,
+    "min": 0.255388,
+    "max": 0.271588,
+    "lowest_lo": 0.177048,
+    "seeds_above_zero": 10
+   },
+   "over_rule|without_flagged|scenario": {
+    "mean": 0.12092900000000002,
+    "min": 0.118808,
+    "max": 0.123273,
+    "lowest_lo": 0.057691,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|plc_group": {
+    "mean": 0.537706,
+    "min": 0.5328,
+    "max": 0.544035,
+    "lowest_lo": 0.246626,
+    "seeds_above_zero": 10
+   },
+   "over_graph|without_flagged|plc_group": {
+    "mean": 0.2610517,
+    "min": 0.254996,
+    "max": 0.271243,
+    "lowest_lo": 0.1103,
+    "seeds_above_zero": 10
+   },
+   "over_rule|without_flagged|plc_group": {
+    "mean": 0.1172593,
+    "min": 0.114963,
+    "max": 0.120229,
+    "lowest_lo": 0.024367,
+    "seeds_above_zero": 10
+   }
+  },
+  "verdict": {
+   "over_local": "Stable",
+   "over_graph": "Stable",
+   "over_rule": "Stable"
+  }
+ },
+ "net6": {
+  "ap": {
+   "local|all": [
+    0.8797873416495303,
+    0.8685816841875117,
+    0.8858356407021977
+   ],
+   "graph|all": [
+    0.9333298322351615,
+    0.9308920088848456,
+    0.9362194773442013
+   ],
+   "graph_dyn|all": [
+    0.9604289690372341,
+    0.9583548204125532,
+    0.9632743046046714
+   ],
+   "local|without_flagged": [
+    0.8789331786037407,
+    0.8710001647220171,
+    0.8855155091975776
+   ],
+   "graph|without_flagged": [
+    0.9299747156582562,
+    0.9272041504690014,
+    0.9333179519806666
+   ],
+   "graph_dyn|without_flagged": [
+    0.9587488473327858,
+    0.9558786993076765,
+    0.9624061838045849
+   ]
+  },
+  "gains": {
+   "over_local|all|scenario": {
+    "mean": 0.0802142,
+    "min": 0.075057,
+    "max": 0.089212,
+    "lowest_lo": 0.040291,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|scenario": {
+    "mean": 0.027296000000000004,
+    "min": 0.022684,
+    "max": 0.031522,
+    "lowest_lo": 0.007166,
+    "seeds_above_zero": 10
+   },
+   "over_rule|all|scenario": {
+    "mean": 0.14248390000000002,
+    "min": 0.140379,
+    "max": 0.145343,
+    "lowest_lo": 0.087743,
+    "seeds_above_zero": 10
+   },
+   "over_local|all|plc_group": {
+    "mean": 0.08167739999999998,
+    "min": 0.076402,
+    "max": 0.090998,
+    "lowest_lo": 0.031431,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|plc_group": {
+    "mean": 0.027576600000000007,
+    "min": 0.022962,
+    "max": 0.031747,
+    "lowest_lo": 0.004803,
+    "seeds_above_zero": 10
+   },
+   "over_rule|all|plc_group": {
+    "mean": 0.1444759,
+    "min": 0.142391,
+    "max": 0.147364,
+    "lowest_lo": 0.081928,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|scenario": {
+    "mean": 0.0805208,
+    "min": 0.071416,
+    "max": 0.087283,
+    "lowest_lo": 0.034349,
+    "seeds_above_zero": 10
+   },
+   "over_graph|without_flagged|scenario": {
+    "mean": 0.0294395,
+    "min": 0.024758,
+    "max": 0.034165,
+    "lowest_lo": 0.006536,
+    "seeds_above_zero": 10
+   },
+   "over_rule|without_flagged|scenario": {
+    "mean": 0.1538911,
+    "min": 0.150963,
+    "max": 0.157586,
+    "lowest_lo": 0.097803,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|plc_group": {
+    "mean": 0.08050189999999999,
+    "min": 0.071888,
+    "max": 0.087166,
+    "lowest_lo": 0.03005,
+    "seeds_above_zero": 10
+   },
+   "over_graph|without_flagged|plc_group": {
+    "mean": 0.029060400000000004,
+    "min": 0.024623,
+    "max": 0.033892,
+    "lowest_lo": 0.004439,
+    "seeds_above_zero": 10
+   },
+   "over_rule|without_flagged|plc_group": {
+    "mean": 0.15549249999999998,
+    "min": 0.152728,
+    "max": 0.159154,
+    "lowest_lo": 0.086752,
+    "seeds_above_zero": 10
+   }
+  },
+  "verdict": {
+   "over_local": "Stable",
+   "over_graph": "Stable",
+   "over_rule": "Stable"
+  }
+ },
+ "richmond": {
+  "ap": {
+   "local|all": [
+    0.6455496761927495,
+    0.627158926452378,
+    0.6638286267640705
+   ],
+   "graph|all": [
+    0.7134053134020373,
+    0.7080306322777724,
+    0.7198933086620423
+   ],
+   "graph_dyn|all": [
+    0.7648457711535483,
+    0.7564640395246442,
+    0.7731782565378156
+   ],
+   "local|without_flagged": [
+    0.6022244200058633,
+    0.5829336334981925,
+    0.6231159237807616
+   ],
+   "graph|without_flagged": [
+    0.6838053333293459,
+    0.6766369399579211,
+    0.6931839422356716
+   ],
+   "graph_dyn|without_flagged": [
+    0.7203403374174409,
+    0.7031849480102075,
+    0.730176082689587
+   ]
+  },
+  "gains": {
+   "over_local|all|scenario": {
+    "mean": 0.1177695,
+    "min": 0.098508,
+    "max": 0.136006,
+    "lowest_lo": 0.06916,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|scenario": {
+    "mean": 0.0513831,
+    "min": 0.042665,
+    "max": 0.06525,
+    "lowest_lo": 0.022156,
+    "seeds_above_zero": 10
+   },
+   "over_rule|all|scenario": {
+    "mean": 0.21102189999999998,
+    "min": 0.202602,
+    "max": 0.219478,
+    "lowest_lo": 0.132985,
+    "seeds_above_zero": 10
+   },
+   "over_local|all|plc_group": {
+    "mean": 0.1008048,
+    "min": 0.084499,
+    "max": 0.11528,
+    "lowest_lo": 0.014244,
+    "seeds_above_zero": 10
+   },
+   "over_graph|all|plc_group": {
+    "mean": 0.047340499999999994,
+    "min": 0.039697,
+    "max": 0.058245,
+    "lowest_lo": -0.011373,
+    "seeds_above_zero": 8
+   },
+   "over_rule|all|plc_group": {
+    "mean": 0.2101922,
+    "min": 0.202794,
+    "max": 0.216816,
+    "lowest_lo": 0.068552,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|scenario": {
+    "mean": 0.11688620000000001,
+    "min": 0.091085,
+    "max": 0.137519,
+    "lowest_lo": 0.063853,
+    "seeds_above_zero": 10
+   },
+   "over_graph|without_flagged|scenario": {
+    "mean": 0.0372953,
+    "min": 0.020537,
+    "max": 0.05002,
+    "lowest_lo": -0.000157,
+    "seeds_above_zero": 9
+   },
+   "over_rule|without_flagged|scenario": {
+    "mean": 0.2593368,
+    "min": 0.242135,
+    "max": 0.269219,
+    "lowest_lo": 0.172002,
+    "seeds_above_zero": 10
+   },
+   "over_local|without_flagged|plc_group": {
+    "mean": 0.09904529999999999,
+    "min": 0.077857,
+    "max": 0.115046,
+    "lowest_lo": -0.008067,
+    "seeds_above_zero": 6
+   },
+   "over_graph|without_flagged|plc_group": {
+    "mean": 0.0327153,
+    "min": 0.017649,
+    "max": 0.043754,
+    "lowest_lo": -0.017732,
+    "seeds_above_zero": 0
+   },
+   "over_rule|without_flagged|plc_group": {
+    "mean": 0.2600818,
+    "min": 0.24623,
+    "max": 0.268875,
+    "lowest_lo": 0.120431,
+    "seeds_above_zero": 10
+   }
+  },
+  "verdict": {
+   "over_local": "Stable",
+   "over_graph": "Mostly stable",
+   "over_rule": "Stable"
+  }
+ }
+}

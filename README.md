@@ -1,0 +1,97 @@
+# OT-Cascade: water network attack impact
+
+Code and result tables for the study "Predicting Supply Loss from Compromised Controllers in Water Networks".
+
+## The study in brief
+
+If an attacker changes the pump settings of a controller (PLC), which areas of a water network lose supply? We simulated 1,728 attack scenarios on three networks (C-Town, Net6 and Richmond) and trained the same random forest on three information sets:
+
+| Information set | Content |
+|---|---|
+| Local | data from the changed device |
+| Graph | local data and the network graph |
+| Graph + dynamics | the above, source flows, spare pumping capacity, storage and a rule-based risk score |
+
+Every controller was tested with its own scenarios left out of training. Average precision (AP) for unseen controllers:
+
+| Network | Local | Graph + dynamics |
+|---|---|---|
+| C-Town | 0.424 | 0.959 |
+| Net6 | 0.883 | 0.963 |
+| Richmond | 0.634 | 0.763 |
+
+Limits: in scenarios with two controllers, the second one could appear in training. On Richmond, the extra gain of dynamics over the graph was uncertain and relied on the rule-based score, and the gains varied with the simulation time step. Operator response was not studied.
+
+## Repository layout
+
+| Path | Content |
+|---|---|
+| `otc/` | simulation engine, control logic, scenario generation and features |
+| `analysis/` | scripts that produce the labels, models, tables and figure |
+| `results/` | summary tables of the study (metrics, intervals, verdicts) |
+| `data/` | C-Town model and controller assignments; see `data/README.md` for the other networks |
+| `docs/data_format.md` | files and columns |
+| `docs/naming.md` | terms of the paper and their names in the code |
+| `tests/` | tests of the simulation engine |
+
+## Installation
+
+Python 3.13 on a CPU is enough. The study ran on Windows 10 with 8 GB of memory.
+
+```
+python -m venv .venv
+.venv\Scripts\activate          (Linux, macOS: source .venv/bin/activate)
+pip install -r requirements.txt
+python analysis/fetch_networks.py
+```
+
+The last command copies Net6 from the installed WNTR package and checks the hashes of all network files.
+
+## Tests
+
+```
+python -m pytest tests
+```
+
+## Reproducing the numbers
+
+Run the scripts from the repository root. They write to `results/`, so commit or copy the shipped tables first if you want to compare. Simulating all Net6 scenarios is the longest step. On the study laptop, `paper_checks.py` and `paper_checks_resolved.py` took about five minutes each for C-Town.
+
+| Step | C-Town | Net6 |
+|---|---|---|
+| Simulate the scenarios | `generate_scenarios.py` | `generate_scenarios.py --case net6` |
+| Solve flagged scenarios again | `ctown_resolve.py`, then `--apply` | `net6_resolve.py`, `net6_resolve_compare.py`, `net6_resolve_labels.py` |
+| Features, models, metrics | `evaluate_feature_sets.py` | `evaluate_feature_sets.py results/net6_first_run --labels=results/net6_resolved` |
+| Without flagged scenarios | | the same with `--exclude-unbalanced` |
+| Nine definitions of harm | `harm_definition_labels.py --case ctown`, `harm_definition_eval.py --case ctown` | the same with `--case net6` |
+
+`ctown_resolve.py` needs the labels of the harm-definition step. For Richmond, place the network file as described in `data/README.md`, then run `richmond_labels.py` and `evaluate_feature_sets.py results/richmond_labels`.
+
+Further analyses:
+
+| Paper | Script |
+|---|---|
+| Loops removed from C-Town | `generate_scenarios.py --closed-frac 0.33` (0.67, 1.0), `evaluate_feature_sets.py results/coupling/c033`, `summarize_coupling.py` |
+| Larger resampling units, single-controller scenarios | `paper_checks.py`, `paper_checks_resolved.py` |
+| Ten training seeds | `ten_seeds.py`, `single_plc.py` |
+| Training without the rule-based score | `without_score.py` |
+| Richmond with finer time steps | `richmond_finer_steps.py`, `label_timestep.py` |
+| Figure | `fig_gains.py` |
+
+`single_plc.py` skips a network whose per-scenario files are missing. Each script describes its options at the top of the file. Decision rules in the scripts were written down before the corresponding run. They were not registered publicly. Analyses chosen after the main results are marked as such.
+
+## Data availability
+
+The repository holds summary tables only. Labels, features and predictions for C-Town and Net6 can be regenerated with the steps above. The Richmond network file, and the per-scenario files derived from it, are not included because the redistribution terms of the network file are not known to us.
+
+## Safety
+
+The scenarios describe the effect of a change (a pump held off, a start level shifted). The repository contains no access method, exploit or device-specific attack step. The networks are public benchmark models. Controllers and areas of Net6 and Richmond are assumptions of the study.
+
+## Citation
+
+See `CITATION.cff`.
+
+## Licence
+
+Code: Apache-2.0 (`LICENSE`). The C-Town files come from DHALSIM under the MIT licence (`THIRD_PARTY_NOTICES.md`).

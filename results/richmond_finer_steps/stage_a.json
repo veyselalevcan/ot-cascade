@@ -1,0 +1,50 @@
+{
+ "attack_free": {
+  "fine_5min": {
+   "flagged": false,
+   "min_served": 0.966,
+   "pass": true
+  },
+  "finer_1min": {
+   "flagged": false,
+   "min_served": 0.9043,
+   "pass": true
+  }
+ },
+ "controls": {
+  "fine_5min": {
+   "scenarios": 128,
+   "pairs": 1024,
+   "agree": 894,
+   "positives": 288,
+   "positives_kept": 252,
+   "flagged_now": 2,
+   "pass": false
+  },
+  "finer_1min": {
+   "scenarios": 32,
+   "pairs": 256,
+   "agree": 252,
+   "positives": 31,
+   "positives_kept": 28,
+   "flagged_now": 0,
+   "pass": false
+  }
+ },
+ "flagged": {
+  "scenarios": 8,
+  "balanced_any_step": {
+   "fine_5min": 1,
+   "finer_1min": 1
+  },
+  "usable_steps": [],
+  "balanced": 0,
+  "by_step": {},
+  "old_positive_pairs": 0,
+  "kept": 0,
+  "persistence": null,
+  "new_positives": 0,
+  "verdict": null
+ },
+ "use_new_labels": false
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.built
+temp.*
+*.pkl
+*.npz
+data/net6/Net6.inp
+data/richmond/

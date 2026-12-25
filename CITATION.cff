@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OT-Cascade: water network attack impact, predicting supply loss from compromised controllers"
+type: software
+authors:
+  - family-names: Alevcan
+    given-names: Veysel
+license: Apache-2.0
+keywords:
+  - water distribution networks
+  - industrial control systems
+  - cyber-physical security
+  - impact prediction
+  - EPANET

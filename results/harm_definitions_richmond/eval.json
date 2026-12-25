@@ -1,0 +1,380 @@
+{
+ "90/5|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 349,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.634,
+  "ap_graph": 0.72,
+  "ap_graph_dyn": 0.763,
+  "A": {
+   "mean": 0.126,
+   "lo": 0.088,
+   "hi": 0.165
+  },
+  "B": {
+   "mean": 0.043,
+   "lo": 0.022,
+   "hi": 0.063
+  },
+  "secs": 37.2
+ },
+ "90/5|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 288,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.583,
+  "ap_graph": 0.693,
+  "ap_graph_dyn": 0.713,
+  "A": {
+   "mean": 0.127,
+   "lo": 0.087,
+   "hi": 0.163
+  },
+  "B": {
+   "mean": 0.021,
+   "lo": -0.0,
+   "hi": 0.043
+  },
+  "secs": 26.4
+ },
+ "80/5|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 412,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.759,
+  "ap_graph": 0.774,
+  "ap_graph_dyn": 0.827,
+  "A": {
+   "mean": 0.067,
+   "lo": 0.021,
+   "hi": 0.111
+  },
+  "B": {
+   "mean": 0.052,
+   "lo": 0.013,
+   "hi": 0.089
+  },
+  "secs": 25.3
+ },
+ "80/5|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 351,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.73,
+  "ap_graph": 0.734,
+  "ap_graph_dyn": 0.799,
+  "A": {
+   "mean": 0.069,
+   "lo": 0.035,
+   "hi": 0.103
+  },
+  "B": {
+   "mean": 0.064,
+   "lo": 0.033,
+   "hi": 0.093
+  },
+  "secs": 41.3
+ },
+ "80/10|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 308,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.659,
+  "ap_graph": 0.745,
+  "ap_graph_dyn": 0.786,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.085,
+   "hi": 0.167
+  },
+  "B": {
+   "mean": 0.041,
+   "lo": 0.02,
+   "hi": 0.061
+  },
+  "secs": 53.1
+ },
+ "80/10|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 248,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.625,
+  "ap_graph": 0.715,
+  "ap_graph_dyn": 0.752,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.087,
+   "hi": 0.163
+  },
+  "B": {
+   "mean": 0.037,
+   "lo": 0.016,
+   "hi": 0.058
+  },
+  "secs": 26.9
+ },
+ "80/20|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 274,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.717,
+  "ap_graph": 0.775,
+  "ap_graph_dyn": 0.83,
+  "A": {
+   "mean": 0.112,
+   "lo": 0.068,
+   "hi": 0.158
+  },
+  "B": {
+   "mean": 0.054,
+   "lo": 0.029,
+   "hi": 0.079
+  },
+  "secs": 30.7
+ },
+ "80/20|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 215,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.689,
+  "ap_graph": 0.757,
+  "ap_graph_dyn": 0.807,
+  "A": {
+   "mean": 0.117,
+   "lo": 0.072,
+   "hi": 0.166
+  },
+  "B": {
+   "mean": 0.049,
+   "lo": 0.024,
+   "hi": 0.073
+  },
+  "secs": 35.9
+ },
+ "90/10|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 308,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.659,
+  "ap_graph": 0.745,
+  "ap_graph_dyn": 0.786,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.085,
+   "hi": 0.167
+  },
+  "B": {
+   "mean": 0.041,
+   "lo": 0.02,
+   "hi": 0.061
+  },
+  "secs": 39.9
+ },
+ "90/10|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 248,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.625,
+  "ap_graph": 0.715,
+  "ap_graph_dyn": 0.752,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.087,
+   "hi": 0.163
+  },
+  "B": {
+   "mean": 0.037,
+   "lo": 0.016,
+   "hi": 0.058
+  },
+  "secs": 33.2
+ },
+ "90/20|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 276,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.719,
+  "ap_graph": 0.781,
+  "ap_graph_dyn": 0.825,
+  "A": {
+   "mean": 0.105,
+   "lo": 0.062,
+   "hi": 0.149
+  },
+  "B": {
+   "mean": 0.044,
+   "lo": 0.022,
+   "hi": 0.068
+  },
+  "secs": 37.7
+ },
+ "90/20|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 217,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.696,
+  "ap_graph": 0.772,
+  "ap_graph_dyn": 0.801,
+  "A": {
+   "mean": 0.105,
+   "lo": 0.061,
+   "hi": 0.152
+  },
+  "B": {
+   "mean": 0.029,
+   "lo": 0.006,
+   "hi": 0.051
+  },
+  "secs": 29.3
+ },
+ "95/5|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 349,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.634,
+  "ap_graph": 0.72,
+  "ap_graph_dyn": 0.763,
+  "A": {
+   "mean": 0.126,
+   "lo": 0.088,
+   "hi": 0.165
+  },
+  "B": {
+   "mean": 0.043,
+   "lo": 0.022,
+   "hi": 0.063
+  },
+  "secs": 37.1
+ },
+ "95/5|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 288,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.583,
+  "ap_graph": 0.693,
+  "ap_graph_dyn": 0.713,
+  "A": {
+   "mean": 0.127,
+   "lo": 0.087,
+   "hi": 0.163
+  },
+  "B": {
+   "mean": 0.021,
+   "lo": -0.0,
+   "hi": 0.043
+  },
+  "secs": 30.0
+ },
+ "95/10|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 308,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.659,
+  "ap_graph": 0.745,
+  "ap_graph_dyn": 0.786,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.085,
+   "hi": 0.167
+  },
+  "B": {
+   "mean": 0.041,
+   "lo": 0.02,
+   "hi": 0.061
+  },
+  "secs": 34.0
+ },
+ "95/10|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 248,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.625,
+  "ap_graph": 0.715,
+  "ap_graph_dyn": 0.752,
+  "A": {
+   "mean": 0.125,
+   "lo": 0.087,
+   "hi": 0.163
+  },
+  "B": {
+   "mean": 0.037,
+   "lo": 0.016,
+   "hi": 0.058
+  },
+  "secs": 37.7
+ },
+ "95/20|all": {
+  "scenarios": 136,
+  "pairs": 1088,
+  "harmed": 259,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.673,
+  "ap_graph": 0.776,
+  "ap_graph_dyn": 0.844,
+  "A": {
+   "mean": 0.167,
+   "lo": 0.114,
+   "hi": 0.222
+  },
+  "B": {
+   "mean": 0.067,
+   "lo": 0.039,
+   "hi": 0.095
+  },
+  "secs": 43.5
+ },
+ "95/20|without_flagged": {
+  "scenarios": 128,
+  "pairs": 1024,
+  "harmed": 200,
+  "plcs_with_harm": 5,
+  "usable": true,
+  "ap_local": 0.66,
+  "ap_graph": 0.762,
+  "ap_graph_dyn": 0.824,
+  "A": {
+   "mean": 0.162,
+   "lo": 0.111,
+   "hi": 0.214
+  },
+  "B": {
+   "mean": 0.062,
+   "lo": 0.033,
+   "hi": 0.089
+  },
+  "secs": 64.2
+ }
+}

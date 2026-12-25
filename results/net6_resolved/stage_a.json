@@ -1,0 +1,45 @@
+{
+ "controls": {
+  "strict": {
+   "pairs": 400,
+   "agreement": 1.0,
+   "first_run_positives": 10,
+   "positives_kept": 10,
+   "unbalanced_scenarios": 0,
+   "pass": true
+  },
+  "strict_15min": {
+   "pairs": 400,
+   "agreement": 1.0,
+   "first_run_positives": 10,
+   "positives_kept": 10,
+   "unbalanced_scenarios": 0,
+   "pass": true
+  }
+ },
+ "unbalanced": {
+  "scenarios": 96,
+  "converged": 92,
+  "converged_by_rung": {
+   "strict": 87,
+   "strict_15min": 5
+  },
+  "convergence_rate": 0.958,
+  "first_run_positive_pairs_in_converged": 239,
+  "positives_kept": 198,
+  "persistence": 0.828,
+  "new_positives": 10,
+  "median_tth_change_min": 0.0,
+  "verdict": "damage is real"
+ },
+ "seconds_per_run": {
+  "count": 205.0,
+  "mean": 12.1,
+  "std": 22.0,
+  "min": 2.4,
+  "25%": 2.7,
+  "50%": 3.7,
+  "75%": 5.5,
+  "max": 125.7
+ }
+}

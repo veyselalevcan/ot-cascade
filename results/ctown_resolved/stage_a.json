@@ -1,0 +1,36 @@
+{
+ "controls": {
+  "strict": {
+   "scenarios": 190,
+   "pairs": 950,
+   "agree": 950,
+   "positives": 110,
+   "positives_kept": 110,
+   "flagged_now": 0,
+   "pass": true
+  },
+  "strict_15min": {
+   "scenarios": 190,
+   "pairs": 950,
+   "agree": 950,
+   "positives": 110,
+   "positives_kept": 110,
+   "flagged_now": 0,
+   "pass": true
+  }
+ },
+ "flagged": {
+  "scenarios": 18,
+  "balanced": 17,
+  "by_rung": {
+   "strict": 17
+  },
+  "old_positive_pairs": 55,
+  "kept": 55,
+  "persistence": 1.0,
+  "new_positives": 0,
+  "median_change_in_time_to_harm_min": 0.0,
+  "verdict": "harm is real"
+ },
+ "use_new_labels": true
+}

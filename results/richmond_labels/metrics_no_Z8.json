@@ -1,0 +1,176 @@
+{
+ "grouped_cv": {
+  "metrics": {
+   "reach": {
+    "auc": 0.577,
+    "ap": 0.271,
+    "spearman_loss": 0.014
+   },
+   "static_v2": {
+    "auc": 0.674,
+    "ap": 0.371,
+    "spearman_loss": 0.328
+   },
+   "graph_dyn_rule": {
+    "auc": 0.831,
+    "ap": 0.603,
+    "spearman_loss": 0.746
+   },
+   "local": {
+    "auc": 0.886,
+    "ap": 0.768,
+    "spearman_loss": 0.637
+   },
+   "graph": {
+    "auc": 0.896,
+    "ap": 0.813,
+    "spearman_loss": 0.623
+   },
+   "graph_dyn": {
+    "auc": 0.913,
+    "ap": 0.817,
+    "spearman_loss": 0.623
+   }
+  },
+  "f1_emergent": {
+   "reach": {
+    "f1_best": 0.483,
+    "emergent_recall": 1.0
+   },
+   "static_v2": {
+    "f1_best": 0.503,
+    "emergent_recall": 0.267
+   },
+   "graph_dyn_rule": {
+    "f1_best": 0.685,
+    "emergent_recall": 0.867
+   },
+   "local": {
+    "f1_best": 0.712,
+    "emergent_recall": 0.133
+   },
+   "graph": {
+    "f1_best": 0.741,
+    "emergent_recall": 0.133
+   },
+   "graph_dyn": {
+    "f1_best": 0.761,
+    "emergent_recall": 0.133
+   }
+  },
+  "n_emergent_pairs": 15,
+  "delta_ap": {
+   "graph_dyn-local": {
+    "mean": 0.05,
+    "lo": 0.007,
+    "hi": 0.101
+   },
+   "graph_dyn-graph": {
+    "mean": 0.004,
+    "lo": -0.03,
+    "hi": 0.037
+   },
+   "graph_dyn-reach": {
+    "mean": 0.545,
+    "lo": 0.453,
+    "hi": 0.633
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.445,
+    "lo": 0.364,
+    "hi": 0.523
+   }
+  }
+ },
+ "leave_plc_out": {
+  "metrics": {
+   "reach": {
+    "auc": 0.577,
+    "ap": 0.271,
+    "spearman_loss": 0.014
+   },
+   "static_v2": {
+    "auc": 0.674,
+    "ap": 0.371,
+    "spearman_loss": 0.328
+   },
+   "graph_dyn_rule": {
+    "auc": 0.831,
+    "ap": 0.603,
+    "spearman_loss": 0.746
+   },
+   "local": {
+    "auc": 0.668,
+    "ap": 0.439,
+    "spearman_loss": 0.252
+   },
+   "graph": {
+    "auc": 0.752,
+    "ap": 0.535,
+    "spearman_loss": 0.094
+   },
+   "graph_dyn": {
+    "auc": 0.834,
+    "ap": 0.617,
+    "spearman_loss": 0.407
+   }
+  },
+  "f1_emergent": {
+   "reach": {
+    "f1_best": 0.483,
+    "emergent_recall": 1.0
+   },
+   "static_v2": {
+    "f1_best": 0.503,
+    "emergent_recall": 0.267
+   },
+   "graph_dyn_rule": {
+    "f1_best": 0.685,
+    "emergent_recall": 0.867
+   },
+   "local": {
+    "f1_best": 0.522,
+    "emergent_recall": 0.533
+   },
+   "graph": {
+    "f1_best": 0.62,
+    "emergent_recall": 0.2
+   },
+   "graph_dyn": {
+    "f1_best": 0.653,
+    "emergent_recall": 0.733
+   }
+  },
+  "n_emergent_pairs": 15,
+  "delta_ap": {
+   "graph_dyn-local": {
+    "mean": 0.182,
+    "lo": 0.107,
+    "hi": 0.261
+   },
+   "graph_dyn-graph": {
+    "mean": 0.084,
+    "lo": 0.042,
+    "hi": 0.132
+   },
+   "graph_dyn-reach": {
+    "mean": 0.348,
+    "lo": 0.25,
+    "hi": 0.448
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.248,
+    "lo": 0.153,
+    "hi": 0.341
+   }
+  }
+ },
+ "tth": {
+  "n": 234,
+  "spearman_buffer_vs_tth": -0.055,
+  "spearman_tankvol_vs_tth": -0.049
+ },
+ "n_scenarios": 136,
+ "n_positive_pairs": 234,
+ "n_unbalanced_scenarios": 8
+}

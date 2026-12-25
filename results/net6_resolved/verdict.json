@@ -1,0 +1,248 @@
+{
+ "n_scenarios_total": 1384,
+ "n_failed": 0,
+ "failed_frac": 0.0,
+ "main": {
+  "verdict": "tekrar edildi",
+  "n_scenarios": 1384,
+  "n_positive_pairs": 250,
+  "n_unbalanced_scenarios": 4,
+  "leave_plc_out_ap": {
+   "reach": 0.083,
+   "static_v2": 0.054,
+   "graph_dyn_rule": 0.819,
+   "local": 0.883,
+   "graph": 0.933,
+   "graph_dyn": 0.963
+  },
+  "leave_plc_out_auc": {
+   "reach": 0.869,
+   "static_v2": 0.755,
+   "graph_dyn_rule": 0.996,
+   "local": 0.99,
+   "graph": 0.996,
+   "graph_dyn": 0.999
+  },
+  "grouped_cv_ap": {
+   "reach": 0.083,
+   "static_v2": 0.054,
+   "graph_dyn_rule": 0.819,
+   "local": 0.929,
+   "graph": 0.939,
+   "graph_dyn": 0.983
+  },
+  "delta_ap_lpo": {
+   "graph_dyn-local": {
+    "mean": 0.08,
+    "lo": 0.047,
+    "hi": 0.118
+   },
+   "graph_dyn-graph": {
+    "mean": 0.03,
+    "lo": 0.016,
+    "hi": 0.048
+   },
+   "graph_dyn-reach": {
+    "mean": 0.88,
+    "lo": 0.85,
+    "hi": 0.91
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.908,
+    "lo": 0.886,
+    "hi": 0.929
+   }
+  },
+  "delta_ap_gcv": {
+   "graph_dyn-local": {
+    "mean": 0.054,
+    "lo": 0.028,
+    "hi": 0.088
+   },
+   "graph_dyn-graph": {
+    "mean": 0.044,
+    "lo": 0.02,
+    "hi": 0.078
+   },
+   "graph_dyn-reach": {
+    "mean": 0.9,
+    "lo": 0.871,
+    "hi": 0.928
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.928,
+    "lo": 0.91,
+    "hi": 0.944
+   }
+  },
+  "tth": {
+   "n": 250,
+   "spearman_buffer_vs_tth": 0.6,
+   "spearman_tankvol_vs_tth": -0.204
+  },
+  "per_area_auc_lpo": {
+   "Z1": {
+    "n_pos": 22,
+    "local": 0.996,
+    "graph_dyn": 1.0
+   },
+   "Z2": {
+    "n_pos": 27,
+    "local": 0.99,
+    "graph_dyn": 0.999
+   },
+   "Z3": {
+    "n_pos": 34,
+    "local": 0.999,
+    "graph_dyn": 1.0
+   },
+   "Z4": {
+    "n_pos": 22,
+    "local": 0.998,
+    "graph_dyn": 1.0
+   },
+   "Z5": {
+    "n_pos": 34,
+    "local": 0.999,
+    "graph_dyn": 1.0
+   },
+   "Z6": {
+    "n_pos": 50,
+    "local": 0.983,
+    "graph_dyn": 1.0
+   },
+   "Z7": {
+    "n_pos": 35,
+    "local": 0.998,
+    "graph_dyn": 0.999
+   },
+   "Z8": {
+    "n_pos": 26,
+    "local": 0.947,
+    "graph_dyn": 0.986
+   }
+  }
+ },
+ "excl_unbalanced": {
+  "verdict": "tekrar edildi",
+  "n_scenarios": 1380,
+  "n_positive_pairs": 242,
+  "n_unbalanced_scenarios": 0,
+  "leave_plc_out_ap": {
+   "reach": 0.079,
+   "static_v2": 0.052,
+   "graph_dyn_rule": 0.805,
+   "local": 0.883,
+   "graph": 0.929,
+   "graph_dyn": 0.961
+  },
+  "leave_plc_out_auc": {
+   "reach": 0.867,
+   "static_v2": 0.754,
+   "graph_dyn_rule": 0.996,
+   "local": 0.989,
+   "graph": 0.995,
+   "graph_dyn": 0.999
+  },
+  "grouped_cv_ap": {
+   "reach": 0.079,
+   "static_v2": 0.052,
+   "graph_dyn_rule": 0.805,
+   "local": 0.938,
+   "graph": 0.952,
+   "graph_dyn": 0.984
+  },
+  "delta_ap_lpo": {
+   "graph_dyn-local": {
+    "mean": 0.079,
+    "lo": 0.042,
+    "hi": 0.123
+   },
+   "graph_dyn-graph": {
+    "mean": 0.033,
+    "lo": 0.014,
+    "hi": 0.054
+   },
+   "graph_dyn-reach": {
+    "mean": 0.88,
+    "lo": 0.85,
+    "hi": 0.909
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.907,
+    "lo": 0.883,
+    "hi": 0.93
+   }
+  },
+  "delta_ap_gcv": {
+   "graph_dyn-local": {
+    "mean": 0.047,
+    "lo": 0.025,
+    "hi": 0.078
+   },
+   "graph_dyn-graph": {
+    "mean": 0.033,
+    "lo": 0.015,
+    "hi": 0.06
+   },
+   "graph_dyn-reach": {
+    "mean": 0.904,
+    "lo": 0.875,
+    "hi": 0.931
+   },
+   "graph_dyn-static_v2": {
+    "mean": 0.931,
+    "lo": 0.912,
+    "hi": 0.948
+   }
+  },
+  "tth": {
+   "n": 242,
+   "spearman_buffer_vs_tth": 0.648,
+   "spearman_tankvol_vs_tth": -0.243
+  },
+  "per_area_auc_lpo": {
+   "Z1": {
+    "n_pos": 21,
+    "local": 0.996,
+    "graph_dyn": 1.0
+   },
+   "Z2": {
+    "n_pos": 26,
+    "local": 0.97,
+    "graph_dyn": 0.998
+   },
+   "Z3": {
+    "n_pos": 33,
+    "local": 0.999,
+    "graph_dyn": 1.0
+   },
+   "Z4": {
+    "n_pos": 21,
+    "local": 0.997,
+    "graph_dyn": 1.0
+   },
+   "Z5": {
+    "n_pos": 33,
+    "local": 0.999,
+    "graph_dyn": 1.0
+   },
+   "Z6": {
+    "n_pos": 49,
+    "local": 0.99,
+    "graph_dyn": 1.0
+   },
+   "Z7": {
+    "n_pos": 34,
+    "local": 0.998,
+    "graph_dyn": 0.999
+   },
+   "Z8": {
+    "n_pos": 25,
+    "local": 0.948,
+    "graph_dyn": 0.983
+   }
+  }
+ },
+ "final": "tekrar edildi"
+}

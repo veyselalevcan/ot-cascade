@@ -1,0 +1,136 @@
+- name: PLC1
+  sensors:
+  - TANK-3325
+  actuators:
+  - PUMP-3830
+  - PUMP-3831
+  - PUMP-3832
+  - PUMP-3833
+  - PUMP-3834
+- name: PLC2
+  sensors:
+  - TANK-3326
+  actuators:
+  - PUMP-3829
+- name: PLC3
+  sensors:
+  - TANK-3333
+  actuators:
+  - PUMP-3835
+  - PUMP-3836
+  - PUMP-3837
+  - PUMP-3838
+  - PUMP-3839
+  - PUMP-3840
+  - PUMP-3841
+- name: PLC4
+  sensors:
+  - TANK-3335
+  actuators:
+  - PUMP-3842
+  - PUMP-3843
+  - PUMP-3844
+- name: PLC5
+  sensors:
+  - TANK-3336
+  actuators:
+  - PUMP-3845
+  - PUMP-3846
+- name: PLC6
+  sensors:
+  - TANK-3337
+  actuators:
+  - PUMP-3847
+  - PUMP-3848
+  - PUMP-3849
+  - PUMP-3850
+  - PUMP-3851
+  - PUMP-3852
+  - PUMP-3853
+- name: PLC7
+  sensors:
+  - TANK-3340
+  actuators:
+  - PUMP-3854
+  - PUMP-3855
+  - PUMP-3856
+- name: PLC8
+  sensors:
+  - TANK-3341
+  actuators:
+  - PUMP-3857
+  - PUMP-3858
+  - PUMP-3859
+- name: PLC9
+  sensors:
+  - TANK-3342
+  actuators:
+  - PUMP-3860
+  - PUMP-3861
+  - PUMP-3862
+- name: PLC10
+  sensors:
+  - TANK-3343
+  actuators:
+  - PUMP-3863
+  - PUMP-3864
+  - PUMP-3865
+  - PUMP-3866
+- name: PLC11
+  sensors:
+  - TANK-3346
+  actuators:
+  - PUMP-3867
+  - PUMP-3868
+  - PUMP-3869
+- name: PLC12
+  sensors:
+  - TANK-3347
+  actuators:
+  - PUMP-3870
+  - PUMP-3871
+- name: PLC13
+  sensors:
+  - TANK-3348
+  actuators:
+  - PUMP-3875
+  - PUMP-3876
+  - PUMP-3877
+- name: PLC14
+  sensors:
+  - TANK-3349
+  actuators:
+  - PUMP-3872
+  - PUMP-3873
+  - PUMP-3874
+- name: PLC15
+  sensors:
+  - TANK-3352
+  actuators:
+  - PUMP-3878
+- name: PLC16
+  sensors:
+  - TANK-3353
+  actuators:
+  - PUMP-3879
+  - PUMP-3880
+  - PUMP-3881
+- name: PLC17
+  sensors:
+  - TANK-3354
+  actuators:
+  - PUMP-3885
+- name: PLC18
+  sensors:
+  - TANK-3355
+  actuators:
+  - PUMP-3882
+  - PUMP-3883
+  - PUMP-3884
+- name: PLC19
+  sensors:
+  - TANK-3356
+  actuators:
+  - PUMP-3886
+  - PUMP-3887
+  - PUMP-3888
