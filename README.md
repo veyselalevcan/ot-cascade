@@ -1,6 +1,6 @@
 # OT-Cascade: water network attack impact
 
-Code and result tables for the study "Predicting Supply Loss from Compromised Controllers in Water Networks".
+Code and result tables for the study "Which Areas Lose Water After a Cyberattack? The Value of the Network Graph and Dynamics".
 
 ## The study in brief
 
