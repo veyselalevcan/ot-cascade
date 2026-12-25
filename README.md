@@ -14,11 +14,13 @@ If an attacker changes the pump settings of a controller (PLC), which areas of a
 
 Every controller was tested with its own scenarios left out of training. Average precision (AP) for unseen controllers:
 
-| Network | Local | Graph + dynamics |
-|---|---|---|
-| C-Town | 0.424 | 0.959 |
-| Net6 | 0.883 | 0.963 |
-| Richmond | 0.634 | 0.763 |
+| Network | Local | Graph | Graph + dynamics |
+|---|---|---|---|
+| C-Town | 0.424 | 0.723 | 0.959 |
+| Net6 | 0.883 | 0.933 | 0.963 |
+| Richmond | 0.634 | 0.720 | 0.763 |
+
+The graph alone improved on local data on all three networks. In Richmond scenarios with a single controller, the 95% interval of this gain included zero.
 
 Limits: in scenarios with two controllers, the second one could appear in training. On Richmond, the extra gain of dynamics over the graph was uncertain and relied on the rule-based score, and the gains varied with the simulation time step. Operator response was not studied.
 
@@ -73,6 +75,7 @@ Further analyses:
 |---|---|
 | Loops removed from C-Town | `generate_scenarios.py --closed-frac 0.33` (0.67, 1.0), `evaluate_feature_sets.py results/coupling/c033`, `summarize_coupling.py` |
 | Larger resampling units, single-controller scenarios | `paper_checks.py`, `paper_checks_resolved.py` |
+| Gain of the graph without dynamics | `graph_only_gains.py` (reads the predictions of the steps above) |
 | Ten training seeds | `ten_seeds.py`, `single_plc.py` |
 | Training without the rule-based score | `without_score.py` |
 | Richmond with finer time steps | `richmond_finer_steps.py`, `label_timestep.py` |

@@ -1,0 +1,96 @@
+{
+ "all": {
+  "main": {
+   "scenarios": 208,
+   "changes": 104,
+   "pairs": 1040,
+   "harmed": 170,
+   "ap": {
+    "local": 0.4238,
+    "graph": 0.7226
+   },
+   "by_scenario": {
+    "mean": 0.298271,
+    "lo": 0.222816,
+    "hi": 0.375393
+   },
+   "by_change_id": {
+    "mean": 0.294832,
+    "lo": 0.189852,
+    "hi": 0.407033
+   },
+   "by_plc_group": {
+    "mean": 0.277292,
+    "lo": 0.067632,
+    "hi": 0.441886
+   }
+  },
+  "single_plc": {
+   "scenarios": 140,
+   "changes": 70,
+   "pairs": 700,
+   "harmed": 64,
+   "ap": {
+    "local": 0.1351,
+    "graph": 0.4316
+   },
+   "by_scenario": {
+    "mean": 0.299724,
+    "lo": 0.190688,
+    "hi": 0.390887
+   },
+   "by_change_id": {
+    "mean": 0.296468,
+    "lo": 0.146527,
+    "hi": 0.427343
+   }
+  }
+ },
+ "without_flagged": {
+  "main": {
+   "scenarios": 207,
+   "changes": 104,
+   "pairs": 1035,
+   "harmed": 165,
+   "ap": {
+    "local": 0.3983,
+    "graph": 0.7017
+   },
+   "by_scenario": {
+    "mean": 0.303116,
+    "lo": 0.227911,
+    "hi": 0.383363
+   },
+   "by_change_id": {
+    "mean": 0.29953,
+    "lo": 0.192641,
+    "hi": 0.408258
+   },
+   "by_plc_group": {
+    "mean": 0.277193,
+    "lo": 0.067458,
+    "hi": 0.440295
+   }
+  },
+  "single_plc": {
+   "scenarios": 140,
+   "changes": 70,
+   "pairs": 700,
+   "harmed": 64,
+   "ap": {
+    "local": 0.1349,
+    "graph": 0.4289
+   },
+   "by_scenario": {
+    "mean": 0.297006,
+    "lo": 0.189923,
+    "hi": 0.389642
+   },
+   "by_change_id": {
+    "mean": 0.293735,
+    "lo": 0.144736,
+    "hi": 0.424225
+   }
+  }
+ }
+}
