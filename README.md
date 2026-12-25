@@ -22,7 +22,7 @@ Every controller was tested with its own scenarios left out of training. Average
 
 The graph alone improved on local data on all three networks. In Richmond scenarios with a single controller, the 95% interval of this gain included zero.
 
-Limits: in scenarios with two controllers, the second one could appear in training. On Richmond, the extra gain of dynamics over the graph was uncertain and relied on the rule-based score, and the gains varied with the simulation time step. Operator response was not studied.
+Limits: in the main results, the second controller of a two-controller scenario could appear in training. With both controllers left out, the gain over local data remained on Net6 but was not confirmed on Richmond, where the graph alone did worse than local data. C-Town was not part of that test. On Richmond, the extra gain of dynamics over the graph was uncertain and relied on the rule-based score, and the gains varied with the simulation time step. Operator response was not studied.
 
 ## Repository layout
 
@@ -79,6 +79,7 @@ Further analyses:
 | Ten training seeds | `ten_seeds.py`, `single_plc.py` |
 | Training without the rule-based score | `without_score.py` |
 | Richmond with finer time steps | `richmond_finer_steps.py`, `label_timestep.py` |
+| Both controllers left out, second learning method, dynamics per device group, run time, top-ranked areas | `further_checks.py` (run `reproduce`, `both net6,richmond`, `boosting`, `groups`, `runtime`, then `summary`; reads the predictions of the steps above) |
 | Figure | `fig_gains.py` |
 
 `single_plc.py` skips a network whose per-scenario files are missing. Each script describes its options at the top of the file. Decision rules in the scripts were written down before the corresponding run. They were not registered publicly. Analyses chosen after the main results are marked as such.

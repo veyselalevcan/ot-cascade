@@ -1,0 +1,59 @@
+{
+ "processor": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+ "logical_cores": 4,
+ "ctown": {
+  "attack_free_s": {
+   "file": 0.2921972998883575
+  },
+  "feature_setup_s": 0.22348270006477833,
+  "training_s": 1.0310132000595331,
+  "training_scenarios": 208,
+  "attacked_median_range_s": [
+   0.3862282499903813,
+   0.306103500071913,
+   1.139179099816829
+  ],
+  "features_and_prediction_median_range_s": [
+   0.11959599994588643,
+   0.10178930009715259,
+   0.13580869999714196
+  ]
+ },
+ "net6": {
+  "attack_free_s": {
+   "strict": 2.5121611999347806,
+   "file": 2.0397421000525355
+  },
+  "feature_setup_s": 2.5612075000535697,
+  "training_s": 1.5387854999862611,
+  "training_scenarios": 1384,
+  "attacked_median_range_s": [
+   2.164206200046465,
+   2.0158865998964757,
+   2.767394500086084
+  ],
+  "features_and_prediction_median_range_s": [
+   0.1219922499731183,
+   0.10592410014942288,
+   0.15718479990027845
+  ]
+ },
+ "richmond": {
+  "attack_free_s": {
+   "strict_15min": 0.4480811001267284
+  },
+  "feature_setup_s": 0.4728874999564141,
+  "training_s": 0.9612404000945389,
+  "training_scenarios": 136,
+  "attacked_median_range_s": [
+   0.5852390499785542,
+   0.4364622998982668,
+   0.9055623998865485
+  ],
+  "features_and_prediction_median_range_s": [
+   0.11471769993659109,
+   0.10295170010067523,
+   0.16249270015396178
+  ]
+ }
+}
