@@ -1,0 +1,2 @@
+# keep files byte for byte, so that the hashes of the network files match
+* -text
