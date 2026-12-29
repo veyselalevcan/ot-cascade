@@ -13,8 +13,11 @@ One row is one scenario-area pair unless stated otherwise. Result folders:
 | `paper_checks` | larger resampling units, single-controller scenarios |
 | `ten_seeds`, `without_score` | ten training seeds, with and without the rule-based score |
 | `richmond_finer_steps`, `label_timestep` | Richmond with 5 min and 1 min hydraulic steps, original labels |
+| `further_checks` | summary results of further checks: both controllers unseen, a second learning method, dynamics per device group, run time |
+| `controller_input_checks` | summary results per controller, per dynamic input, for other groupings into areas, solver warnings and loops |
+| `pressure_rule`, `pressure_rule_analyses` | summary results with the pressure rule, used for Richmond in the paper |
 
-The Richmond results in the paper use the pressure rule: a junction with a pressure of 15 m or more is not counted as under-served. The rule changed 71 Richmond labels and none on C-Town and Net6. Folders marked "original labels" hold the results without the rule.
+The Richmond results in the paper use the pressure rule: a junction with a pressure of 15 m or more is not counted as under-served. The rule changed 71 Richmond labels and none on C-Town and Net6. The rule is applied only in `pressure_rule` and `pressure_rule_analyses`. The Richmond results in all other folders use the original labels.
 
 ## Columns
 
