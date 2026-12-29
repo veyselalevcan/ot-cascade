@@ -16,8 +16,9 @@ One row is one scenario-area pair unless stated otherwise. Result folders:
 | `further_checks` | summary results of further checks: both controllers unseen, a second learning method, dynamics per device group, run time |
 | `controller_input_checks` | summary results per controller, per dynamic input, for other groupings into areas, solver warnings and loops |
 | `pressure_rule`, `pressure_rule_analyses` | summary results with the pressure rule, used for Richmond in the paper |
+| `matching_step_checks` | summary results for Richmond with the pressure rule: labels and model inputs from the same 5 min or 1 min step, gain over the rule-based score, and totals of contradictory steps for three solver settings in the four most affected scenarios |
 
-The Richmond results in the paper use the pressure rule: a junction with a pressure of 15 m or more is not counted as under-served. The rule changed 71 Richmond labels and none on C-Town and Net6. The rule is applied only in `pressure_rule` and `pressure_rule_analyses`. The Richmond results in all other folders use the original labels.
+The Richmond results in the paper use the pressure rule: a junction with a pressure of 15 m or more is not counted as under-served. The rule changed 71 Richmond labels and none on C-Town and Net6. The rule is applied only in `pressure_rule`, `pressure_rule_analyses` and `matching_step_checks`. The Richmond results in all other folders use the original labels.
 
 ## Columns
 

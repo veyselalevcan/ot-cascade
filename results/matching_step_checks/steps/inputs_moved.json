@@ -1,0 +1,71 @@
+{
+ "5min": {
+  "l_own_flow": {
+   "changed": 1008,
+   "largest": 0.0008422772997741697,
+   "rank_corr": 0.9999999999999998
+  },
+  "l_tank_vol": {
+   "changed": 720,
+   "largest": 68.47050313778982,
+   "rank_corr": 0.9998324902006765
+  },
+  "g_share": {
+   "changed": 664,
+   "largest": 0.07299707537608935,
+   "rank_corr": 0.9991098914032949
+  },
+  "g_redundancy": {
+   "changed": 288,
+   "largest": 0.0011321196640015074,
+   "rank_corr": 0.9999999999999999
+  },
+  "g_buffer_h": {
+   "changed": 848,
+   "largest": 11.203643798828125,
+   "rank_corr": 0.9981098927727632
+  },
+  "g_m4a": {
+   "changed": 428,
+   "largest": 0.09768557548522949,
+   "rank_corr": 0.9998735951517618
+  }
+ },
+ "1min": {
+  "f_reach": {
+   "changed": 94,
+   "largest": 0.11111111111111116,
+   "rank_corr": 0.9717900107200643
+  },
+  "l_own_flow": {
+   "changed": 992,
+   "largest": 0.0019723549456577283,
+   "rank_corr": 0.9999999999999998
+  },
+  "l_tank_vol": {
+   "changed": 976,
+   "largest": 151.68643042647682,
+   "rank_corr": 0.9996697663956197
+  },
+  "g_share": {
+   "changed": 682,
+   "largest": 0.2371355780332528,
+   "rank_corr": 0.9891271173015056
+  },
+  "g_redundancy": {
+   "changed": 288,
+   "largest": 0.04086016512756352,
+   "rank_corr": 0.9999999999999999
+  },
+  "g_buffer_h": {
+   "changed": 848,
+   "largest": 6.642185211181641,
+   "rank_corr": 0.9883976494820379
+  },
+  "g_m4a": {
+   "changed": 428,
+   "largest": 0.36083507537841797,
+   "rank_corr": 0.9992587121118843
+  }
+ }
+}

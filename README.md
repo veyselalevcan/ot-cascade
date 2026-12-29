@@ -86,6 +86,7 @@ Further analyses:
 | Pressure rule: count of affected labels on each network | `pressure_rule_scan.py` |
 | Pressure rule: Richmond labels, main results, ten seeds, definitions of harm | `pressure_rule.py` (`labels`, `evaluate`, `summary`) |
 | Pressure rule: the other Richmond analyses | `pressure_rule_analyses.py`, `pressure_rule_extra.py`, `pressure_rule_small_checks.py` |
+| Richmond at 5 and 1 min with labels and model inputs from the same step, gain over the rule-based score, cause of the contradictory steps | `matching_step_checks.py` (`rule`, `baselines`, `steps`, `summary`, `contradiction`) |
 | Figures | `fig_overview.py`, `fig_gains.py` |
 
 `single_plc.py` skips a network whose per-scenario files are missing. Each script describes its options at the top of the file. Decision rules in the scripts were written down before the corresponding run. They were not registered publicly. Analyses chosen after the main results are marked as such.

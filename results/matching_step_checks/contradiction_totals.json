@@ -1,0 +1,17 @@
+{
+ "main_setting": {
+  "scenarios": 4,
+  "contradictory": 269,
+  "under_served": 2003
+ },
+ "accuracy_1e-6": {
+  "scenarios": 4,
+  "contradictory": 6,
+  "under_served": 2694
+ },
+ "step_5min": {
+  "scenarios": 4,
+  "contradictory": 430,
+  "under_served": 2878
+ }
+}
