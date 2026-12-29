@@ -18,11 +18,13 @@ Every controller was tested with its own scenarios left out of training. Average
 |---|---|---|---|
 | C-Town | 0.424 | 0.723 | 0.959 |
 | Net6 | 0.883 | 0.933 | 0.963 |
-| Richmond | 0.634 | 0.720 | 0.763 |
+| Richmond | 0.742 | 0.791 | 0.807 |
 
-The graph alone improved on local data on all three networks. In Richmond scenarios with a single controller, the 95% interval of this gain included zero.
+The graph alone improved on local data on all three networks.
 
-Limits: in the main results, the second controller of a two-controller scenario could appear in training. With both controllers left out, the gain over local data remained on Net6 but was not confirmed on Richmond, where the graph alone did worse than local data. C-Town was not part of that test. On Richmond, the extra gain of dynamics over the graph was uncertain and relied on the rule-based score, and the gains varied with the simulation time step. Operator response was not studied.
+The Richmond values use a pressure rule. In some steps the simulator reported a shortage at junctions with enough pressure for full supply. These steps are ignored, which removed 71 of the 349 harmed scenario-area pairs. The rule changed no label on C-Town and Net6.
+
+Limits: in the main results, the second controller of a two-controller scenario could appear in training. With both controllers left out, the gain over local data remained on Net6 but was not confirmed on Richmond, where the graph alone did worse than local data. C-Town was not part of that test. With one controller, the full gain was uncertain on Richmond. The extra gain of dynamics over the graph was not confirmed on Richmond, and a second learning method did not confirm it on Net6. The Richmond gain over local data was not confirmed with a 5 min time step or when whole controller groups were resampled. Operator response was not studied.
 
 ## Repository layout
 
@@ -80,13 +82,17 @@ Further analyses:
 | Training without the rule-based score | `without_score.py` |
 | Richmond with finer time steps | `richmond_finer_steps.py`, `label_timestep.py` |
 | Both controllers left out, second learning method, dynamics per device group, run time, top-ranked areas | `further_checks.py` (run `reproduce`, `both net6,richmond`, `boosting`, `groups`, `runtime`, then `summary`; reads the predictions of the steps above) |
-| Figure | `fig_gains.py` |
+| Results per controller and per dynamic input, solver warnings, loops, other groupings into areas | `controller_input_checks.py` |
+| Pressure rule: count of affected labels on each network | `pressure_rule_scan.py` |
+| Pressure rule: Richmond labels, main results, ten seeds, definitions of harm | `pressure_rule.py` (`labels`, `evaluate`, `summary`) |
+| Pressure rule: the other Richmond analyses | `pressure_rule_analyses.py`, `pressure_rule_extra.py`, `pressure_rule_small_checks.py` |
+| Figures | `fig_overview.py`, `fig_gains.py` |
 
 `single_plc.py` skips a network whose per-scenario files are missing. Each script describes its options at the top of the file. Decision rules in the scripts were written down before the corresponding run. They were not registered publicly. Analyses chosen after the main results are marked as such.
 
 ## Data availability
 
-The repository holds summary tables only. Labels, features and predictions for C-Town and Net6 can be regenerated with the steps above. The Richmond network file, and the per-scenario files derived from it, are not included because the redistribution terms of the network file are not known to us.
+The repository holds summary tables only. `results/richmond_labels` and the other Richmond folders without the pressure rule keep the results with the original labels; `docs/data_format.md` lists them. Labels, features and predictions for C-Town and Net6 can be regenerated with the steps above. The Richmond network file, and the per-scenario files derived from it, are not included because the redistribution terms of the network file are not known to us.
 
 ## Safety
 

@@ -1,0 +1,69 @@
+{
+ "15min_5min": {
+  "pairs": 1008,
+  "changed": 42,
+  "harm_gained": 33,
+  "harm_lost": 9,
+  "scenarios_changed": 40,
+  "areas_changed": {
+   "Z1": 27,
+   "Z8": 14,
+   "Z3": 1
+  },
+  "changed_with_zero_on_one_side": 41,
+  "changed_larger_share_quartiles": [
+   0.062,
+   0.062,
+   0.786
+  ],
+  "unchanged_harmed_share_quartiles": [
+   0.247,
+   0.782,
+   0.786
+  ]
+ },
+ "15min_1min": {
+  "pairs": 1000,
+  "changed": 16,
+  "harm_gained": 0,
+  "harm_lost": 16,
+  "scenarios_changed": 16,
+  "areas_changed": {
+   "Z8": 15,
+   "Z3": 1
+  },
+  "changed_with_zero_on_one_side": 15,
+  "changed_larger_share_quartiles": [
+   0.786,
+   0.786,
+   0.786
+  ],
+  "unchanged_harmed_share_quartiles": [
+   0.216,
+   0.782,
+   0.786
+  ]
+ },
+ "5min_1min": {
+  "pairs": 1000,
+  "changed": 40,
+  "harm_gained": 0,
+  "harm_lost": 40,
+  "scenarios_changed": 39,
+  "areas_changed": {
+   "Z1": 27,
+   "Z8": 13
+  },
+  "changed_with_zero_on_one_side": 40,
+  "changed_larger_share_quartiles": [
+   0.062,
+   0.062,
+   0.786
+  ],
+  "unchanged_harmed_share_quartiles": [
+   0.216,
+   0.782,
+   0.786
+  ]
+ }
+}

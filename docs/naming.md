@@ -12,6 +12,9 @@
 | Known devices | scenario-level split |
 | Flagged scenario | `unbalanced` = 1: EPANET reported an unbalanced time step |
 | Stricter solver setting | `strict`; `strict_15min` also uses a 15 min hydraulic step |
+| Pressure rule (contradictory steps ignored) | `consistent`, scripts `pressure_rule*.py` |
+| Original labels | `stored`, `engine` |
+| Longer shortages kept as harmed | `long_kept` |
 | Finer Richmond time steps | `fine_5min`, `finer_1min` |
 
 The scenarios `RPM-1` to `RPM-3` in `otc/scenarios.py` are three worked examples of remote parameter manipulation, used by the tests.

@@ -1,0 +1,20 @@
+{
+ "c033": {
+  "attack_free_warning": false,
+  "scenarios": 208,
+  "with_warning": 13,
+  "labels_differing": 0
+ },
+ "c067": {
+  "attack_free_warning": false,
+  "scenarios": 208,
+  "with_warning": 15,
+  "labels_differing": 0
+ },
+ "c100": {
+  "attack_free_warning": false,
+  "scenarios": 208,
+  "with_warning": 39,
+  "labels_differing": 0
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "stored|all": {
+  "harmed": 349,
+  "untrained_ap": {
+   "reach": 0.3196,
+   "static": 0.4226,
+   "rule": 0.5542
+  },
+  "one_plc": {
+   "pairs": 640,
+   "harmed": 152,
+   "plcs_with_harm": 5,
+   "ap": {
+    "local": 0.458,
+    "graph": 0.4643,
+    "graph_dyn": 0.5765,
+    "rule": 0.4018
+   },
+   "by_scenario": {
+    "over_local": [
+     0.1145,
+     0.0671,
+     0.1636
+    ],
+    "over_graph": [
+     0.1081,
+     0.0743,
+     0.1404
+    ],
+    "over_rule": [
+     0.1779,
+     0.0517,
+     0.3086
+    ],
+    "graph_over_local": [
+     0.0064,
+     -0.0329,
+     0.0487
+    ]
+   },
+   "by_change": {
+    "over_local": [
+     0.1162,
+     0.0579,
+     0.1712
+    ],
+    "over_graph": [
+     0.1068,
+     0.0622,
+     0.1496
+    ],
+    "over_rule": [
+     0.1804,
+     0.006,
+     0.3531
+    ],
+    "graph_over_local": [
+     0.0093,
+     -0.034,
+     0.0561
+    ]
+   }
+  },
+  "joint": 15,
+  "joint_recall": {
+   "local": {
+    "f1_best": 0.665765,
+    "emergent_recall": 0.4
+   },
+   "graph": {
+    "f1_best": 0.726241,
+    "emergent_recall": 0.333333
+   },
+   "graph_dyn": {
+    "f1_best": 0.750678,
+    "emergent_recall": 0.6
+   },
+   "rule": {
+    "f1_best": 0.600871,
+    "emergent_recall": 0.866667
+   }
+  },
+  "area_harm_rate": {
+   "Z1": 0.331,
+   "Z2": 0.279,
+   "Z3": 0.235,
+   "Z4": 0.081,
+   "Z5": 0.294,
+   "Z6": 0.228,
+   "Z7": 0.272,
+   "Z8": 0.846
+  },
+  "distinct_label_sets": 6,
+  "harmed_80_5": 412,
+  "harmed_95_5": 349
+ },
+ "stored|without_flagged": {
+  "harmed": 288,
+  "untrained_ap": {
+   "reach": 0.257,
+   "static": 0.3912,
+   "rule": 0.4578
+  },
+  "one_plc": {
+   "pairs": 608,
+   "harmed": 121,
+   "plcs_with_harm": 5,
+   "ap": {
+    "local": 0.4041,
+    "graph": 0.4205,
+    "graph_dyn": 0.5046,
+    "rule": 0.2645
+   },
+   "by_scenario": {
+    "over_local": [
+     0.0968,
+     0.0422,
+     0.1494
+    ],
+    "over_graph": [
+     0.0816,
+     0.0474,
+     0.1174
+    ],
+    "over_rule": [
+     0.2353,
+     0.1287,
+     0.3469
+    ],
+    "graph_over_local": [
+     0.0151,
+     -0.0227,
+     0.0561
+    ]
+   },
+   "by_change": {
+    "over_local": [
+     0.0984,
+     0.0378,
+     0.1576
+    ],
+    "over_graph": [
+     0.0817,
+     0.0336,
+     0.1314
+    ],
+    "over_rule": [
+     0.2331,
+     0.084,
+     0.3823
+    ],
+    "graph_over_local": [
+     0.0167,
+     -0.014,
+     0.0567
+    ]
+   }
+  },
+  "joint": 4,
+  "joint_recall": {
+   "local": {
+    "f1_best": 0.635332,
+    "emergent_recall": 0.0
+   },
+   "graph": {
+    "f1_best": 0.712838,
+    "emergent_recall": 0.0
+   },
+   "graph_dyn": {
+    "f1_best": 0.707038,
+    "emergent_recall": 0.0
+   },
+   "rule": {
+    "f1_best": 0.51773,
+    "emergent_recall": 0.5
+   }
+  },
+  "area_harm_rate": {
+   "Z1": 0.289,
+   "Z2": 0.234,
+   "Z3": 0.188,
+   "Z4": 0.039,
+   "Z5": 0.25,
+   "Z6": 0.18,
+   "Z7": 0.234,
+   "Z8": 0.836
+  },
+  "distinct_label_sets": 6,
+  "harmed_80_5": 351,
+  "harmed_95_5": 288
+ },
+ "stored|no_weak_area": {
+  "harmed": 234,
+  "ap": {
+   "local": 0.4394,
+   "graph": 0.5354,
+   "graph_dyn": 0.6173,
+   "rule": 0.6032
+  },
+  "gains": {
+   "over_local": [
+    0.1824,
+    0.107,
+    0.2611
+   ],
+   "over_graph": [
+    0.0842,
+    0.0418,
+    0.1321
+   ],
+   "over_rule": [
+    0.0167,
+    -0.033,
+    0.0699
+   ],
+   "graph_over_local": [
+    0.0982,
+    0.0498,
+    0.1502
+   ]
+  }
+ },
+ "consistent|all": {
+  "harmed": 278,
+  "untrained_ap": {
+   "reach": 0.2478,
+   "static": 0.3621,
+   "rule": 0.5187
+  },
+  "one_plc": {
+   "pairs": 640,
+   "harmed": 97,
+   "plcs_with_harm": 5,
+   "ap": {
+    "local": 0.5768,
+    "graph": 0.5571,
+    "graph_dyn": 0.6496,
+    "rule": 0.3059
+   },
+   "by_scenario": {
+    "over_local": [
+     0.0695,
+     -0.0067,
+     0.1459
+    ],
+    "over_graph": [
+     0.088,
+     0.0365,
+     0.1376
+    ],
+    "over_rule": [
+     0.3481,
+     0.1874,
+     0.5063
+    ],
+    "graph_over_local": [
+     -0.0185,
+     -0.0678,
+     0.0307
+    ]
+   },
+   "by_change": {
+    "over_local": [
+     0.0698,
+     -0.0273,
+     0.1642
+    ],
+    "over_graph": [
+     0.0874,
+     0.0213,
+     0.1543
+    ],
+    "over_rule": [
+     0.3512,
+     0.1158,
+     0.5717
+    ],
+    "graph_over_local": [
+     -0.0175,
+     -0.0826,
+     0.0391
+    ]
+   }
+  },
+  "joint": 10,
+  "joint_recall": {
+   "local": {
+    "f1_best": 0.764007,
+    "emergent_recall": 0.6
+   },
+   "graph": {
+    "f1_best": 0.826389,
+    "emergent_recall": 0.0
+   },
+   "graph_dyn": {
+    "f1_best": 0.816,
+    "emergent_recall": 0.8
+   },
+   "rule": {
+    "f1_best": 0.569579,
+    "emergent_recall": 1.0
+   }
+  },
+  "area_harm_rate": {
+   "Z1": 0.221,
+   "Z2": 0.162,
+   "Z3": 0.235,
+   "Z4": 0.081,
+   "Z5": 0.228,
+   "Z6": 0.228,
+   "Z7": 0.051,
+   "Z8": 0.838
+  },
+  "distinct_label_sets": 7,
+  "harmed_80_5": 353,
+  "harmed_95_5": 277
+ },
+ "consistent|without_flagged": {
+  "harmed": 231,
+  "untrained_ap": {
+   "reach": 0.2012,
+   "static": 0.3294,
+   "rule": 0.4288
+  },
+  "one_plc": {
+   "pairs": 608,
+   "harmed": 75,
+   "plcs_with_harm": 5,
+   "ap": {
+    "local": 0.521,
+    "graph": 0.514,
+    "graph_dyn": 0.6151,
+    "rule": 0.1612
+   },
+   "by_scenario": {
+    "over_local": [
+     0.0873,
+     0.0038,
+     0.1685
+    ],
+    "over_graph": [
+     0.0967,
+     0.0456,
+     0.147
+    ],
+    "over_rule": [
+     0.4488,
+     0.3199,
+     0.5775
+    ],
+    "graph_over_local": [
+     -0.0094,
+     -0.0703,
+     0.0463
+    ]
+   },
+   "by_change": {
+    "over_local": [
+     0.0846,
+     -0.0284,
+     0.1859
+    ],
+    "over_graph": [
+     0.0955,
+     0.0218,
+     0.1644
+    ],
+    "over_rule": [
+     0.4446,
+     0.2678,
+     0.6205
+    ],
+    "graph_over_local": [
+     -0.011,
+     -0.0852,
+     0.0497
+    ]
+   }
+  },
+  "joint": 2,
+  "joint_recall": {
+   "local": {
+    "f1_best": 0.7751,
+    "emergent_recall": 0.0
+   },
+   "graph": {
+    "f1_best": 0.831643,
+    "emergent_recall": 0.0
+   },
+   "graph_dyn": {
+    "f1_best": 0.789272,
+    "emergent_recall": 0.0
+   },
+   "rule": {
+    "f1_best": 0.508876,
+    "emergent_recall": 1.0
+   }
+  },
+  "area_harm_rate": {
+   "Z1": 0.219,
+   "Z2": 0.164,
+   "Z3": 0.188,
+   "Z4": 0.039,
+   "Z5": 0.18,
+   "Z6": 0.18,
+   "Z7": 0.008,
+   "Z8": 0.828
+  },
+  "distinct_label_sets": 7,
+  "harmed_80_5": 300,
+  "harmed_95_5": 230
+ },
+ "consistent|no_weak_area": {
+  "harmed": 164,
+  "ap": {
+   "local": 0.5461,
+   "graph": 0.6489,
+   "graph_dyn": 0.6576,
+   "rule": 0.6208
+  },
+  "gains": {
+   "over_local": [
+    0.1152,
+    0.0395,
+    0.2028
+   ],
+   "over_graph": [
+    0.0108,
+    -0.0337,
+    0.0561
+   ],
+   "over_rule": [
+    0.0355,
+    -0.0238,
+    0.0923
+   ],
+   "graph_over_local": [
+    0.1044,
+    0.0475,
+    0.1646
+   ]
+  }
+ }
+}

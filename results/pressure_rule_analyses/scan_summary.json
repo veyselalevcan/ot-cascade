@@ -1,0 +1,110 @@
+{
+ "ctown": {
+  "pairs": 1040,
+  "not_scanned": 0,
+  "scenarios_not_reproduced": [],
+  "pairs_with_any_share_changed": 0,
+  "time_to_harm_changed": 0,
+  "definitions": {
+   "80/5": {
+    "harmed_old": 162,
+    "lost": 0,
+    "gained": 0
+   },
+   "80/10": {
+    "harmed_old": 160,
+    "lost": 0,
+    "gained": 0
+   },
+   "80/20": {
+    "harmed_old": 150,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/5": {
+    "harmed_old": 170,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/10": {
+    "harmed_old": 162,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/20": {
+    "harmed_old": 150,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/5": {
+    "harmed_old": 170,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/10": {
+    "harmed_old": 162,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/20": {
+    "harmed_old": 152,
+    "lost": 0,
+    "gained": 0
+   }
+  }
+ },
+ "net6": {
+  "pairs": 11072,
+  "not_scanned": 0,
+  "scenarios_not_reproduced": [],
+  "pairs_with_any_share_changed": 4,
+  "time_to_harm_changed": 0,
+  "definitions": {
+   "80/5": {
+    "harmed_old": 250,
+    "lost": 0,
+    "gained": 0
+   },
+   "80/10": {
+    "harmed_old": 214,
+    "lost": 0,
+    "gained": 0
+   },
+   "80/20": {
+    "harmed_old": 191,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/5": {
+    "harmed_old": 250,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/10": {
+    "harmed_old": 199,
+    "lost": 0,
+    "gained": 0
+   },
+   "90/20": {
+    "harmed_old": 183,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/5": {
+    "harmed_old": 250,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/10": {
+    "harmed_old": 198,
+    "lost": 0,
+    "gained": 0
+   },
+   "95/20": {
+    "harmed_old": 191,
+    "lost": 0,
+    "gained": 0
+   }
+  }
+ }
+}

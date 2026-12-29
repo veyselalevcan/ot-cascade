@@ -20,8 +20,8 @@ ROWS = [
     ("C-Town, 1 flagged removed", "ctown_resolved/eval.json", 0.8, False),
     ("Net6, all scenarios", "net6_resolved/metrics.json", 2.2, True),
     ("Net6, 4 flagged removed", "net6_resolved/metrics_excl_unbal.json", 3.0, False),
-    ("Richmond, all scenarios", "richmond_labels/metrics.json", 4.4, True),
-    ("Richmond, 8 flagged removed", "richmond_labels/metrics_excl_unbal.json", 5.2, False),
+    ("Richmond, all scenarios", "pressure_rule/summary.json", 4.4, True),
+    ("Richmond, 8 flagged removed", "pressure_rule/summary.json", 5.2, False),
 ]
 # key, title, right limit; widths follow the limits so all panels share one scale
 PANELS = [("graph-local", "Graph\nover local", 0.56),
@@ -32,6 +32,12 @@ BLUE, INK, MUTED, GRID = "#257de0", "#191919", "#666666", "#e7e7e7"
 
 def interval(key, label, path, full):
     """Mean and 95% interval of one gain, scenarios as the resampling unit."""
+    if path.startswith("pressure_rule"):      # Richmond labels with the pressure rule
+        with open(os.path.join(ROOT, "results", path), encoding="utf-8") as f:
+            m = json.load(f)["sets"]["consistent|" + ("all" if full else "without_flagged")]
+        gain = {"graph-local": "graph_over_local", "graph_dyn-local": "over_local",
+                "graph_dyn-graph": "over_graph"}[key]
+        return m["seed0"]["scenario"][gain]
     if key == "graph-local":
         case = label.split(",")[0].lower().replace("-", "")
         with open(os.path.join(ROOT, "results", "graph_only_gains", case + ".json"),

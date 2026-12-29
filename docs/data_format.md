@@ -7,12 +7,14 @@ One row is one scenario-area pair unless stated otherwise. Result folders:
 | `ctown` | C-Town, first labels |
 | `ctown_resolved` | C-Town after the flagged scenarios were solved again |
 | `net6_first_run`, `net6_resolved` | Net6 before and after the flagged scenarios were solved again |
-| `richmond_labels` | Richmond |
+| `richmond_labels` | Richmond with the original labels |
 | `coupling` | C-Town with a third, two thirds and all of the loop pipes closed |
-| `harm_definitions_<network>` | nine definitions of harm |
+| `harm_definitions_<network>` | nine definitions of harm, original labels |
 | `paper_checks` | larger resampling units, single-controller scenarios |
 | `ten_seeds`, `without_score` | ten training seeds, with and without the rule-based score |
-| `richmond_finer_steps`, `label_timestep` | Richmond with 5 min and 1 min hydraulic steps |
+| `richmond_finer_steps`, `label_timestep` | Richmond with 5 min and 1 min hydraulic steps, original labels |
+
+The Richmond results in the paper use the pressure rule: a junction with a pressure of 15 m or more is not counted as under-served. The rule changed 71 Richmond labels and none on C-Town and Net6. Folders marked "original labels" hold the results without the rule.
 
 ## Columns
 
