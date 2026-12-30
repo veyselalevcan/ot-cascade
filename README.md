@@ -93,7 +93,9 @@ Further analyses:
 
 ## Data availability
 
-The repository holds summary tables only. `results/richmond_labels` and the other Richmond folders without the pressure rule keep the results with the original labels; `docs/data_format.md` lists them. Labels, features and predictions for C-Town and Net6 can be regenerated with the steps above. The Richmond network file, and the per-scenario files derived from it, are not included because the redistribution terms of the network file are not known to us.
+Dataset on Zenodo: [When Water Controllers Are Hacked: A Dataset of Simulated Cyberattacks on Water Networks](https://doi.org/10.5281/zenodo.25626764) (CC BY 4.0). It holds the per-scenario labels, features and model predictions for C-Town and Net6, and summary tables for all three networks.
+
+This repository holds summary tables only. `results/richmond_labels` and the other Richmond folders without the pressure rule keep the results with the original labels; `docs/data_format.md` lists them. Labels, features and predictions for C-Town and Net6 are in the Zenodo dataset and can also be regenerated with the steps above. The Richmond network file, and the per-scenario files derived from it, are not included because the redistribution terms of the network file are not known to us.
 
 ## Safety
 
