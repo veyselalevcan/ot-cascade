@@ -1,0 +1,41 @@
+{
+ "scenario": "PLC5|forced_closed@2h",
+ "source": "features.csv and preds_90_5_all.npz in ctown_resolved of the dataset (doi:10.5281/zenodo.25626764)",
+ "areas": {
+  "DMA1": {
+   "affected": 0,
+   "tth_min": null,
+   "local": 0.14,
+   "graph": 0.078,
+   "graph_dyn": 0.03
+  },
+  "DMA2": {
+   "affected": 0,
+   "tth_min": null,
+   "local": 0.431,
+   "graph": 0.1,
+   "graph_dyn": 0.028
+  },
+  "DMA3": {
+   "affected": 0,
+   "tth_min": null,
+   "local": 0.234,
+   "graph": 0.047,
+   "graph_dyn": 0.019
+  },
+  "DMA4": {
+   "affected": 1,
+   "tth_min": 165,
+   "local": 0.036,
+   "graph": 0.208,
+   "graph_dyn": 0.846
+  },
+  "DMA5": {
+   "affected": 1,
+   "tth_min": 335,
+   "local": 0.037,
+   "graph": 0.215,
+   "graph_dyn": 0.849
+  }
+ }
+}

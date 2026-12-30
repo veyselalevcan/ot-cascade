@@ -2,6 +2,10 @@
 
 Code and result tables for the study "Which Areas Lose Water After a Cyberattack? The Value of the Network Graph and Dynamics".
 
+![Three panels. 1: map of the C-Town water network as a graph. The attacked controller PLC5 stops its pumps, and areas DMA4 and DMA5 run short of water after 2 h 45 min and 5 h 35 min. 2: predicted risk for the two areas is 4% with local data, 21 to 22% with the graph, and 85% with graph and dynamics; the other three areas stay supplied. 3: average precision from local data to graph and dynamics rises from 0.42 to 0.96 on C-Town, 0.88 to 0.96 on Net6 and 0.74 to 0.81 on Richmond.](figures/summary.png)
+
+Panels 1 and 2 show one example scenario; panel 3 shows the results over all scenarios.
+
 ## The study in brief
 
 If an attacker changes the pump settings of a controller (PLC), which areas of a water network lose supply? We simulated 1,728 attack scenarios on three networks (C-Town, Net6 and Richmond) and trained the same random forest on three information sets:
@@ -34,6 +38,7 @@ Limits: in the main results, the second controller of a two-controller scenario 
 | `analysis/` | scripts that produce the labels, models, tables and figure |
 | `results/` | summary tables of the study (metrics, intervals, verdicts) |
 | `data/` | C-Town model and controller assignments; see `data/README.md` for the other networks |
+| `figures/` | the figure shown above |
 | `docs/data_format.md` | files and columns |
 | `docs/naming.md` | terms of the paper and their names in the code |
 | `tests/` | tests of the simulation engine |
@@ -87,7 +92,7 @@ Further analyses:
 | Pressure rule: Richmond labels, main results, ten seeds, definitions of harm | `pressure_rule.py` (`labels`, `evaluate`, `summary`) |
 | Pressure rule: the other Richmond analyses | `pressure_rule_analyses.py`, `pressure_rule_extra.py`, `pressure_rule_small_checks.py` |
 | Richmond at 5 and 1 min with labels and model inputs from the same step, gain over the rule-based score, cause of the contradictory steps | `matching_step_checks.py` (`rule`, `baselines`, `steps`, `summary`, `contradiction`) |
-| Figures | `fig_overview.py`, `fig_gains.py` |
+| Figures | `fig_summary.py` (figure above), `fig_overview.py`, `fig_gains.py` |
 
 `single_plc.py` skips a network whose per-scenario files are missing. Each script describes its options at the top of the file. Decision rules in the scripts were written down before the corresponding run. They were not registered publicly. Analyses chosen after the main results are marked as such.
 
